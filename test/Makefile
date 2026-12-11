@@ -4,7 +4,7 @@
 # defaults
 SIM ?= icarus
 FST ?= -fst # Use more efficient FST format
-TOPLEVEL_LANG ?= verilog
+TOPLEVEL_LANG ?= tt_um_custom_cpu8
 SRC_DIR = $(PWD)/../src
 PROJECT_SOURCES = project.v
 
